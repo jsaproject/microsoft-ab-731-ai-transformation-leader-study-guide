@@ -164,7 +164,7 @@ Anomaly detection is a classical discriminative task that identifies rare items 
 
 - **Full online study guide & flashcards:** [AB-731 Study Guide on PassIT](https://passitstudy.com/en/guides/msft_ab_731/)
 - **5 more explained exam questions:** [AB-731 Free Exam Questions](https://passitstudy.com/en/certifications/msft_ab_731/practice/)
-- **Free 20-question timed mock (no sign-up):** [Start free AB-731 mock exam](https://passitstudy.com/en/demo/msft_ab_731/#demo)
+- **Free 20-question timed mock (no sign-up):** [Start free AB-731 practice exam](https://passitstudy.com/en/exam/msft_ab_731/)
 - **Complete bank (462 explained questions, 120 flashcards, 25 cheat-sheet cards, 3 guide chapters, €2.99 one-time, no subscription):** [AB-731 Certification Pack](https://passitstudy.com/en/certifications/msft_ab_731/)
 
 ## Disclaimer
